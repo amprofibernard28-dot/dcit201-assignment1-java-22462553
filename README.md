@@ -2,7 +2,7 @@
 
 **Name:** Bernard Amprofi
 **Student ID:** 22462553
-**Repository:** https://github.com/YOUR-USERNAME/dcit201-assignment1-java-22462553
+**Repository:** https://github.com/amprofibernard28-dot/dcit201-assignment1-java-22462553
 
 ## Question 1: Encapsulation
 
@@ -161,4 +161,4 @@ Notification is abstract. It has methods with no body (getChannel, isValidRecipi
 
 ## Use of AI
 
-I used an AI tool (Claude by Anthropic). It wrote the Java code, the test programs and the draft of this README, including the written answers.
+I used an AI tool (Claude) to explain concepts and error messages.
